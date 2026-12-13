@@ -31,6 +31,7 @@ EUROPE_TERMS = ['europe','nato','poland','czech','germany','france','britain','u
 CYBER = ['cyber','ransomware','malware','phishing','data breach','data leak','hacked','hacking','ddos','vulnerability','zero-day','zero day','botnet','apt','infostealer','exploit','credential']
 DRONES = ['drone','uav','uas','unmanned','shahed','geran','fpv','counter-uas','counter drone','anti-drone','loitering munition']
 UKRAINE = ['ukraine','ukrainian','russia-ukraine','russian invasion','donetsk','kherson','zaporizhzhia','crimea','kursk region']
+MASS_SHOOTINGS = ['mass shooting','mass shootings','school shooting','school shootings','active shooter','shooting rampage','multiple people shot','gun attack','fusillade','schiesserei','schießerei','tiroteo','tiroteio']
 PHYSICAL = ['sabotage','explosion','terror','attack','arson','railway','power grid','critical infrastructure','airspace','incursion','intercept','missile','strike','bombing','shooting','border']
 CONFIRMED_HINTS = ['announced','confirmed','statement','officially','according to police','according to the ministry','according to the government','advisory','security alert','cert-eu','cisa','cert.pl','ncsc']
 
@@ -47,6 +48,7 @@ def entry_date(entry):
 
 def categorize(text, default):
     s=text.lower()
+    if any(k in s for k in MASS_SHOOTINGS): return 'mass_shootings'
     if any(k in s for k in DRONES): return 'drones'
     if any(k in s for k in UKRAINE): return 'ukraine'
     if any(k in s for k in CYBER): return 'cyber'
@@ -94,7 +96,7 @@ def fetch_feed(feed):
             category=categorize(text,feed.get('default_category'))
             lat,lon,region,area=locate(text,feed.get('region','Global'))
             tags=[]
-            for label,terms in [('sabotage',['sabotage']),('ransomware',['ransomware']),('critical infrastructure',['critical infrastructure']),('airspace',['airspace']),('UAS',['drone','uav','uas']),('electronic warfare',['electronic warfare','jamming']),('NATO',['nato'])]:
+            for label,terms in [('mass shooting',MASS_SHOOTINGS),('sabotage',['sabotage']),('ransomware',['ransomware']),('critical infrastructure',['critical infrastructure']),('airspace',['airspace']),('UAS',['drone','uav','uas']),('electronic warfare',['electronic warfare','jamming']),('NATO',['nato'])]:
                 if any(term in text.lower() for term in terms): tags.append(label)
             items.append({'id':item_id(url,title),'title':title,'summary':summary,'url':url,'source':source_title,'feed':feed['name'],'published_at':published.isoformat(),'category':category,'confidence':confidence(feed.get('type'),text),'region':region,'area':area,'lat':lat,'lon':lon,'tags':tags,'source_type':feed.get('type','media')})
         print(f"OK {feed['name']}: {len(items)} items")

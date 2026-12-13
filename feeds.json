@@ -10,4 +10,5 @@
   {"name":"Google News · Drone technology","url":"https://news.google.com/rss/search?q=military+drone+UAS+counter-UAS+electronic+warfare+technology&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"drones","region":"Global"},
   {"name":"Google News · Cyber incidents Europe","url":"https://news.google.com/rss/search?q=cyberattack+ransomware+critical+infrastructure+Europe&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"cyber","region":"Europe"},
   {"name":"Google News · Global security","url":"https://news.google.com/rss/search?q=terrorism+security+incident+critical+infrastructure+attack+world&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"physical","region":"Global"}
+  ,{"name":"Google News · Global mass shootings","url":"https://news.google.com/rss/search?q=%28%22mass+shooting%22+OR+%22school+shooting%22+OR+%22active+shooter%22+OR+%22multiple+people+shot%22+OR+%22gun+attack%22%29&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"mass_shootings","region":"Global"}
 ]

@@ -1,61 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="cs">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0b1220"><meta name="description" content="Global Security Intelligence — OSINT security, cyber, Ukraine and drone monitoring.">
-  <title>Global Security Intelligence</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eef1f4"><meta name="description" content="Global Security Intelligence – přehled bezpečnostních událostí, kybernetických hrozeb, války na Ukrajině a dronů.">
+<title>Global Security Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="shell">
-    <header class="topbar">
-      <a class="brand" href="#top" aria-label="Global Security Intelligence home"><span class="brand-mark">G<span>SI</span></span><span class="brand-name">GLOBAL SECURITY<br><b>INTELLIGENCE</b></span></a>
-      <div class="top-meta"><span class="live-dot"></span><span id="feed-status">FEED STATUS · WAITING FOR DATA</span><span class="meta-sep">/</span><span id="updated-at">LAST UPDATE · —</span></div>
-      <div class="top-actions"><button id="refresh-btn" class="ghost-btn" title="Reload published feed"><span>↻</span><span data-i18n="refresh">Refresh</span></button><button id="lang-btn" class="lang-btn" aria-label="Switch language">CZ</button></div>
-    </header>
-
-    <main id="top">
-      <section class="hero">
-        <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="eyebrow">OPEN SOURCE INTELLIGENCE · GLOBAL MONITOR</span></div><h1 data-i18n="headline">Security developments.<br><em>One operational picture.</em></h1><p data-i18n="intro">A curated view of physical security incidents, cyber threats, the war in Ukraine and unmanned systems — with Europe as the primary area of interest.</p></div>
-        <div class="hero-side"><div class="clock-label" data-i18n="localtime">LOCAL TIME · PRAGUE</div><div class="clock" id="clock">--:--:--</div><div class="schedule"><span class="schedule-icon">◷</span><span data-i18n="schedule">Automated collection · 4 times daily</span></div><div class="disclaimer" data-i18n="disclaimer">OSINT overview. Reports may be incomplete or unverified. Always consult original sources.</div></div>
-      </section>
-
-      <section class="metrics" aria-label="Incident overview">
-        <article class="metric metric-red"><div class="metric-top"><span data-i18n="metric_all">REPORTED ITEMS</span><span class="metric-symbol">◈</span></div><div class="metric-value" id="count-all">—</div><div class="metric-foot" data-i18n="last24">IN LAST 24 HOURS</div></article>
-        <article class="metric"><div class="metric-top"><span data-i18n="metric_cyber">CYBER SECURITY</span><span class="metric-symbol">⌘</span></div><div class="metric-value" id="count-cyber">—</div><div class="metric-foot" data-i18n="metric_cyber_sub">THREATS & ADVISORIES</div></article>
-        <article class="metric"><div class="metric-top"><span data-i18n="metric_ukraine">UKRAINE WAR</span><span class="metric-symbol">◎</span></div><div class="metric-value" id="count-ukraine">—</div><div class="metric-foot" data-i18n="metric_ukraine_sub">CONFLICT UPDATES</div></article>
-        <article class="metric"><div class="metric-top"><span data-i18n="metric_drones">DRONE WATCH</span><span class="metric-symbol">⌁</span></div><div class="metric-value" id="count-drones">—</div><div class="metric-foot" data-i18n="metric_drones_sub">UAS · COUNTER-UAS · EW</div></article>
-      </section>
-
-      <section class="map-section panel">
-        <div class="section-head"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="map_eyebrow">GEOSPATIAL OVERVIEW</span></div><h2 data-i18n="map_title">Incident map</h2></div><div class="map-legend"><span><i class="dot dot-physical"></i><span data-i18n="physical">Physical</span></span><span><i class="dot dot-mass"></i><span data-i18n="mass_shootings">Mass shootings</span></span><span><i class="dot dot-cyber"></i><span data-i18n="cyber">Cyber</span></span><span><i class="dot dot-conflict"></i><span data-i18n="conflict">Conflict</span></span><span><i class="dot dot-drone"></i><span data-i18n="drones">Drones</span></span></div></div>
-        <div id="map" role="img" aria-label="Map of reported security events"></div><div class="map-note" data-i18n="map_note">Locations are approximate country- or region-level indicators based on report text, not precise incident coordinates.</div>
-      </section>
-
-      <section class="intel-layout">
-        <div class="feed-column">
-          <div class="section-head feed-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="feed_eyebrow">LIVE INTELLIGENCE FEED</span></div><h2 data-i18n="feed_title">Latest developments</h2></div><div class="result-count" id="result-count">0 ITEMS</div></div>
-          <div class="filters">
-            <label class="search-wrap"><span>⌕</span><input id="search" type="search" data-i18n-placeholder="search" placeholder="Search incidents, countries, sources…"></label>
-            <select id="category-filter" aria-label="Category"><option value="all" data-i18n="all_categories">All categories</option><option value="physical" data-i18n="physical">Physical security</option><option value="mass_shootings" data-i18n="mass_shootings">Mass shootings</option><option value="cyber" data-i18n="cyber">Cyber security</option><option value="ukraine" data-i18n="ukraine">Ukraine war</option><option value="drones" data-i18n="drones">Drones</option><option value="geopolitics" data-i18n="geopolitics">Geopolitics</option></select>
-            <select id="region-filter" aria-label="Region"><option value="all" data-i18n="all_regions">All regions</option><option value="Europe">Europe</option><option value="Ukraine">Ukraine</option><option value="Middle East">Middle East</option><option value="Asia-Pacific">Asia-Pacific</option><option value="Americas">Americas</option><option value="Global">Global / unknown</option></select>
-            <select id="confidence-filter" aria-label="Confidence"><option value="all" data-i18n="all_confidence">All confidence levels</option><option value="confirmed" data-i18n="confirmed">Official / confirmed</option><option value="reported" data-i18n="reported">Reported / developing</option></select>
-          </div>
-          <div id="feed" class="feed-list"><div class="empty-state"><div class="empty-icon">◌</div><h3 data-i18n="loading">Loading intelligence feed…</h3><p data-i18n="loading_desc">The dashboard will display collected reports here.</p></div></div>
-          <div class="feed-footer"><span data-i18n="source_notice">Every item links to its original publisher. Headlines and excerpts remain attributed to the source.</span><button id="show-more" class="text-btn" hidden data-i18n="show_more">Show more ↓</button></div>
-        </div>
-        <aside class="side-column">
-          <section class="side-panel"><div class="side-title"><span class="side-icon">◉</span><div><div class="eyebrow" data-i18n="focus_eyebrow">PRIORITY AREA</div><h3 data-i18n="focus_title">Europe focus</h3></div></div><p data-i18n="focus_text">Enhanced attention to the eastern flank, critical infrastructure, airspace security and regional cyber resilience.</p><div class="focus-tags"><span>CZ</span><span>PL</span><span>DE</span><span>BALTICS</span><span>NORDICS</span><span>UA</span></div></section>
-          <section class="side-panel"><div class="side-title"><span class="side-icon">⌁</span><div><div class="eyebrow" data-i18n="drone_eyebrow">SPECIAL TOPIC</div><h3 data-i18n="drone_title">Drone intelligence</h3></div></div><p data-i18n="drone_text">Track public reporting on UAS platforms, counter-UAS systems, electronic warfare, procurement and operational lessons at a strategic level.</p><div class="topic-list"><span>01 <b data-i18n="drone_1">New systems & platforms</b></span><span>02 <b data-i18n="drone_2">Counter-UAS & air defence</b></span><span>03 <b data-i18n="drone_3">Industry & procurement</b></span><span>04 <b data-i18n="drone_4">Doctrine & lessons learned</b></span></div></section>
-          <section class="side-panel source-panel"><div class="eyebrow" data-i18n="sources_eyebrow">COLLECTION SOURCES</div><h3 data-i18n="sources_title">Source mix</h3><div class="source-row"><span class="source-bullet official"></span><div><b data-i18n="official_sources">Official agencies & CERTs</b><small>CERT-EU · CISA · CERT Polska · NCSC</small></div></div><div class="source-row"><span class="source-bullet analysis"></span><div><b data-i18n="analysis_sources">Research & analysis</b><small>ISW · ENISA · security institutes</small></div></div><div class="source-row"><span class="source-bullet media"></span><div><b data-i18n="media_sources">International media</b><small>Google News RSS discovery · publishers</small></div></div><div class="source-caveat" data-i18n="source_caveat">Source availability and feed formats can change. A missing feed does not mean an absence of incidents.</div></section>
-        </aside>
-      </section>
-      <footer class="footer"><div class="footer-brand">GSI <span>GLOBAL SECURITY INTELLIGENCE</span></div><div data-i18n="footer_note">Independent OSINT aggregation · Not an official government product</div><div class="footer-right">BUILD 0.1.0</div></footer>
-    </main>
-  </div>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="app.js"></script>
+<div class="wrap">
+<header class="top">
+  <div class="identity"><div class="logo">GSI</div><div class="brand"><div class="eyebrow" data-i18n="subtitle">GLOBÁLNÍ BEZPEČNOSTNÍ PŘEHLED · OSINT</div><h1>Global Security Intelligence</h1><div class="meta"><span id="feed-status">Načítám data…</span><span class="meta-dot">·</span><span id="updated-at">Poslední aktualizace: —</span></div></div></div>
+  <div class="top-actions"><button class="btn" id="refresh-btn" type="button" data-i18n="refresh">Obnovit</button><button class="btn lang-btn" id="lang-btn" type="button">EN</button></div>
+</header>
+<section class="region-section">
+  <div class="section-title"><h2 data-i18n="regions">Přehled regionů</h2><p data-i18n="regionHint">Vyber region pro filtrování zpráv. Počty vyjadřují počet zachycených zpráv, nikoli míru rizika.</p></div>
+  <div class="regions" id="regions"></div>
+</section>
+<section class="filters" aria-label="Filters">
+  <div class="field grow"><label for="search" data-i18n="search">Hledat události, země, zdroje…</label><input id="search" type="search" data-i18n-placeholder="search" placeholder="Hledat události, země, zdroje…"></div>
+  <div class="field"><label for="region-filter" data-i18n="region">Region</label><select id="region-filter"><option value="all" data-i18n="allRegions">Všechny regiony</option><option value="Europe">Evropa</option><option value="Ukraine">Ukrajina</option><option value="Middle East">Blízký východ</option><option value="Asia-Pacific">Asie a Pacifik</option><option value="Americas">Amerika</option><option value="Global">Globální / neurčeno</option></select></div>
+  <div class="field"><label for="category-filter" data-i18n="category">Kategorie</label><select id="category-filter"><option value="all" data-i18n="allCategories">Všechny kategorie</option><option value="physical" data-i18n="physical">Fyzická bezpečnost</option><option value="mass_shootings" data-i18n="mass_shootings">Masové střelby</option><option value="cyber" data-i18n="cyber">Kybernetická bezpečnost</option><option value="ukraine" data-i18n="ukraine">Válka na Ukrajině</option><option value="drones" data-i18n="drones">Drony</option><option value="geopolitics" data-i18n="geopolitics">Geopolitika</option></select></div>
+  <div class="field"><label for="confidence-filter" data-i18n="confidence">Ověření</label><select id="confidence-filter"><option value="all" data-i18n="allConfidence">Všechny stavy</option><option value="confirmed" data-i18n="confirmed">Oficiální zdroj</option><option value="reported" data-i18n="reported">Mediální zpráva</option></select></div>
+  <div class="field sort-field"><label for="sort-filter" data-i18n="sort">Řazení</label><select id="sort-filter"><option value="new" data-i18n="newest">Nejnovější</option><option value="old" data-i18n="oldest">Nejstarší</option></select></div>
+  <button class="btn reset-btn" id="reset-btn" type="button" data-i18n="reset">Zrušit filtry</button>
+</section>
+<div class="countline"><h2 data-i18n="timeline">Bezpečnostní události</h2><span id="result-count">—</span></div>
+<main class="timeline" id="timeline"><div class="empty">Načítám zprávy…</div></main>
+<section class="map-section">
+  <div class="section-title"><h2 data-i18n="map">Mapa událostí</h2><p data-i18n="mapHint">Lokace jsou přibližné a odvozené z textu zpráv. Nejde o přesné souřadnice incidentů.</p></div>
+  <div id="map" role="img" aria-label="Map of reported security events"></div>
+</section>
+<footer><span>GSI · Global Security Intelligence</span><span data-i18n="footer">Nezávislá OSINT agregace · Nejde o oficiální produkt státní instituce</span></footer>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="app.js"></script>
 </body></html>

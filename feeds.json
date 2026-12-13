@@ -1,0 +1,13 @@
+[
+  {"name":"CERT-EU Security Advisories","url":"https://cert.europa.eu/publications/security-advisories-rss","type":"official","default_category":"cyber","region":"Europe"},
+  {"name":"CERT Polska","url":"https://cert.pl/en/rss.xml","type":"official","default_category":"cyber","region":"Europe"},
+  {"name":"CISA Cybersecurity Advisories","url":"https://www.cisa.gov/cybersecurity-advisories/all.xml","type":"official","default_category":"cyber","region":"Americas"},
+  {"name":"UK NCSC","url":"https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml","type":"official","default_category":"cyber","region":"Europe"},
+  {"name":"BSI Germany","url":"https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_CS.xml","type":"official","default_category":"cyber","region":"Europe"},
+  {"name":"Google News · Europe security","url":"https://news.google.com/rss/search?q=(sabotage+OR+explosion+OR+attack+OR+drone+OR+airspace)+Europe&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"physical","region":"Europe"},
+  {"name":"Google News · Ukraine war","url":"https://news.google.com/rss/search?q=Ukraine+war+front+military+developments&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"ukraine","region":"Ukraine"},
+  {"name":"Google News · Ukraine drones","url":"https://news.google.com/rss/search?q=Ukraine+Russia+drone+UAV+Shahed+counter-drone&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"drones","region":"Ukraine"},
+  {"name":"Google News · Drone technology","url":"https://news.google.com/rss/search?q=military+drone+UAS+counter-UAS+electronic+warfare+technology&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"drones","region":"Global"},
+  {"name":"Google News · Cyber incidents Europe","url":"https://news.google.com/rss/search?q=cyberattack+ransomware+critical+infrastructure+Europe&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"cyber","region":"Europe"},
+  {"name":"Google News · Global security","url":"https://news.google.com/rss/search?q=terrorism+security+incident+critical+infrastructure+attack+world&hl=en-US&gl=US&ceid=US:en","type":"media","default_category":"physical","region":"Global"}
+]

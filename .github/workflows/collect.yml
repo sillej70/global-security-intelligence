@@ -1,0 +1,36 @@
+name: Collect OSINT data
+on:
+  workflow_dispatch:
+  schedule:
+    # Four runs daily in Prague local time (DST-aware); avoid the top of the hour.
+    - cron: '17 6,12,18,23 * * *'
+      timezone: Europe/Prague
+permissions:
+  contents: write
+concurrency:
+  group: collect-osint
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Collect and enrich public reports
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: python scripts/collect.py
+      - name: Commit updated feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/events.json
+          git diff --cached --quiet || git commit -m "chore: refresh OSINT feed"
+          git push

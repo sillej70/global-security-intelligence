@@ -142,7 +142,10 @@ def ai_enrich(events):
           "Each significance and confidence note must be one concise sentence. Do not claim independent verification.\n\nITEM:\n"+json.dumps(payload,ensure_ascii=False))
         try:
             resp=requests.post('https://api.openai.com/v1/responses',headers={'Authorization':f'Bearer {api_key}','Content-Type':'application/json'},json={'model':model,'input':prompt,'store':False},timeout=50)
-            resp.raise_for_status(); data=resp.json()
+            if not resp.ok:
+                print(f"WARN AI API HTTP {resp.status_code}: {resp.text[:1200]}")
+                resp.raise_for_status()
+            data=resp.json()
             output=data.get('output_text','')
             if not output:
                 for block in data.get('output',[]):

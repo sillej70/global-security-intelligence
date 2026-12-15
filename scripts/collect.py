@@ -127,7 +127,7 @@ def fetch_feed(feed):
 def ai_enrich(events):
     api_key=os.getenv('OPENAI_API_KEY')
     if not api_key or not events: return events
-    model=os.getenv('OPENAI_MODEL','gpt-6.2-astra')
+    model=os.getenv('OPENAI_MODEL') or 'gpt-4.1-mini'
     # Limit API use to the newest 25 items. The model must distinguish sourced fact from inference.
     enriched=0
     for event in events:

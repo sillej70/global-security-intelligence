@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:38:05.895781+00:00",
+  "generated_at": "2026-12-15T19:41:53.248178+00:00",
   "event_count": 160,
   "sources_total": 12,
   "events": [
@@ -748,6 +748,44 @@
       "source_type": "media"
     },
     {
+      "id": "92e05081ba44d4f4",
+      "title": "14 years after mass shooting at Sandy Hook Elementary, school safety remains a top priority across US - WIVB News 4",
+      "summary": "14 years after mass shooting at Sandy Hook Elementary, school safety remains a top priority across US WIVB News 4",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYVZIX2lQT3paVTFDaHU0cG55ZFFndFpBMDA0TTVTSi1VSklNOWlGOGYzazFGLXJGYXh6dFN2Sk5PRi1FMnZRaU5hbG4tNEhvMjJmMHJZUFhpd2ZreEtjc3QxR2RFbXY1cloxWGNRZEFVSmtuWnZvYWhXQVNwM3Fhc1YxQklrbnRTdElWdlhpbmROTUlmN2F1ekUwb1JxUGxYd2xCSGRTbGk1U2pFSF90dDNXZlQ4a094UjlaQ1JpTXA1MUNob2NieEtudjVGaGd5aXRR?oc=5",
+      "source": "WIVB News 4",
+      "feed": "Google News · Global mass shootings",
+      "published_at": "2026-12-14T21:15:24+00:00",
+      "category": "soft_targets",
+      "confidence": "reported",
+      "region": "Global",
+      "area": "Global",
+      "lat": null,
+      "lon": null,
+      "tags": [
+        "mass shooting"
+      ],
+      "source_type": "media"
+    },
+    {
+      "id": "13454c619cad5923",
+      "title": "Memphis police looking for 3 suspects in North Memphis mass shooting - The Commercial Appeal",
+      "summary": "Memphis police looking for 3 suspects in North Memphis mass shooting The Commercial Appeal",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSm1YZ2s3ZEJlbDVVYjNFWEh4Nm5RUlkyTmpSZXRybU1ia2U3SWVESngxYkJ2cDdWdHhyZ2hMRjRSYjZNcGtIekp5S1F4dWtUcGRVcTRJOFhPVXYtRWl1cHZFdWY3REpseEdtdFU0cDNCTkEyLVA0a3dJYTVLV003X0dRUVhUaFE3dDlGSVdIeEVNbGFROEdYSE9PeUNrNmxrTlVfSHZaUQ?oc=5",
+      "source": "The Commercial Appeal",
+      "feed": "Google News · Global mass shootings",
+      "published_at": "2026-12-14T20:56:00+00:00",
+      "category": "soft_targets",
+      "confidence": "reported",
+      "region": "Global",
+      "area": "Global",
+      "lat": null,
+      "lon": null,
+      "tags": [
+        "mass shooting"
+      ],
+      "source_type": "media"
+    },
+    {
       "id": "c14f28b129b01adf",
       "title": "Deputies honored for response at homeschool academy after ‘active shooter’ call - WSAV-TV",
       "summary": "Deputies honored for response at homeschool academy after ‘active shooter’ call WSAV-TV",
@@ -1026,6 +1064,23 @@
       "area": "Russia",
       "lat": 60.0,
       "lon": 90.0,
+      "tags": [],
+      "source_type": "media"
+    },
+    {
+      "id": "31631e01e75402cb",
+      "title": "US fighter base in Germany adds grenade launcher muscle as threats mount in Europe - Stars and Stripes",
+      "summary": "US fighter base in Germany adds grenade launcher muscle as threats mount in Europe Stars and Stripes",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWkxaDh6TDZBSkN4TXJ6VHRIazNSR1JtcThldVhTNVhjYjNrNGFQZnpiX2tTMW45MmZGTjZHQ0N0VW5lMWxKSVpURURDZTY4bHhLOGNFSElNa0tzZXdPVkV5cmpuV0lLX25FaV81bjhyYm9kQmpUQXM1T3dpRDNGT3hCODNQOS13WmRwdlVieV9STy1nNmhJbEw3UEtud00?oc=5",
+      "source": "Stars and Stripes",
+      "feed": "Google News · Europe security",
+      "published_at": "2026-12-14T13:36:48+00:00",
+      "category": "hybrid_threats",
+      "confidence": "reported",
+      "region": "Europe",
+      "area": "Germany",
+      "lat": 51.16,
+      "lon": 10.45,
       "tags": [],
       "source_type": "media"
     },
@@ -1358,23 +1413,6 @@
       "source_type": "media"
     },
     {
-      "id": "4ea31fb1118b90c4",
-      "title": "Man wanted for 19-year-old’s death after shooting at College Mall near IU - Fox 59",
-      "summary": "Man wanted for 19-year-old’s death after shooting at College Mall near IU Fox 59",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzV5TXJRZVk4SHpDczRfSk5PdnpVOWV0bGs3c09RZG9uUGd2eUg2RGNTZ0ZLUFNFMUpwaWZPUDRkTk1heE5qUlhwdUY5ZjNTa0l3TUdZXzBnTWVWZkZacm1VdGt5cnZ1Z1hsX2UxdVJZdDlwbEM0dlBIYVhKMWlWdDlBYWkwNkUzTnFydlFmdlUwWjhkZFpZZzRjQlN1b2ZzYjhYWdIBqgFBVV95cUxPYWxtS1M3MlBoSWJqbTFlLWZtbjl1S1lZc3ZNTDJ0TENOMW45UldiakpOQXJPWXBVVHd2SzRQQUpXYVFSRDhjZGhFb3JRaUhQNjQzR2VsaGFtQ3VFWll5ZUFielhHNGxqNHh3VF9NUWtBdTJoTkJPdjE5Nlg4N3didHhnUHg4X2lNUTV3OE1XWG94UDctTTM3ejNOSm9sOThNUDV0aEc0eXhfQQ?oc=5",
-      "source": "Fox 59",
-      "feed": "Google News · Global mass shootings",
-      "published_at": "2026-12-13T22:24:15+00:00",
-      "category": "hybrid_threats",
-      "confidence": "reported",
-      "region": "Global",
-      "area": "Global",
-      "lat": null,
-      "lon": null,
-      "tags": [],
-      "source_type": "media"
-    },
-    {
       "id": "7e2aaa62e26c4e43",
       "title": "LIVE UPDATES: 1 dead following College Mall shooting Sunday, suspect named - Indiana Daily Student",
       "summary": "LIVE UPDATES: 1 dead following College Mall shooting Sunday, suspect named Indiana Daily Student",
@@ -1492,23 +1530,6 @@
       "area": "Ukraine",
       "lat": 48.5,
       "lon": 31.2,
-      "tags": [],
-      "source_type": "media"
-    },
-    {
-      "id": "4af06599153265b0",
-      "title": "Serbia begins three days of mourning after deadly blast at explosives factory - The Guardian",
-      "summary": "Serbia begins three days of mourning after deadly blast at explosives factory The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORF8zOFdHNHhtcUh2ZHpneno2eFk3ak9CRklvNmF1VDZ6REdWSTFENnJKTXVELXN6elRxMUx4ejNra25hZFpFbWNKcC1CR3hXM2RVWUdUM3VqVUs4RHNjeE81bTA5dVRnUWhtalNpcHZ0eUlNQVpEUFU2YVJhVGM0aGd5MnBSa0pvWTdIbFQxdHVjTHR2dGxDcENaMW1sMVg0Nk1qVUtZOXVhemM?oc=5",
-      "source": "The Guardian",
-      "feed": "Google News · Europe security",
-      "published_at": "2026-12-13T12:44:00+00:00",
-      "category": "hybrid_threats",
-      "confidence": "reported",
-      "region": "Europe",
-      "area": "Europe (approx.)",
-      "lat": 51.2,
-      "lon": 10.4,
       "tags": [],
       "source_type": "media"
     },
@@ -1683,25 +1704,6 @@
       "source": "Action News 5",
       "feed": "Google News · Global mass shootings",
       "published_at": "2026-12-12T02:10:00+00:00",
-      "category": "soft_targets",
-      "confidence": "reported",
-      "region": "Global",
-      "area": "Global",
-      "lat": null,
-      "lon": null,
-      "tags": [
-        "mass shooting"
-      ],
-      "source_type": "media"
-    },
-    {
-      "id": "b9da1ce8108804a1",
-      "title": "Here's how common active shooter attacks are at religious institutions - KCRA",
-      "summary": "Here's how common active shooter attacks are at religious institutions KCRA",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjVPSGxyY2g1bXFKcEpNbDNTTENEWnZQTmFqZGxYZjZ6N01PR3h2M25mZ2tGYy1aZnRGbjdfbEtNb01Xd3BCeWhaVGR1NUNnN2lUbTVvbUEtYU9EZ2hfNXJ4b2RfNGY1bHFVa3hvRzNxd0JjYmJ2T2JiYVZHT0NoY0Z2ZXFfcTJ5bklxVg?oc=5",
-      "source": "KCRA",
-      "feed": "Google News · Global mass shootings",
-      "published_at": "2026-12-11T23:55:00+00:00",
       "category": "soft_targets",
       "confidence": "reported",
       "region": "Global",

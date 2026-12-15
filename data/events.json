@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-15T19:48:38.798724+00:00",
+  "generated_at": "2026-12-15T19:55:05.929953+00:00",
   "event_count": 162,
   "sources_total": 12,
   "events": [
+    {
+      "id": "f365a3a5f84e6f53",
+      "title": "Multiple people shot at Charleston shopping centre - Ticker News",
+      "summary": "Multiple people shot at Charleston shopping centre Ticker News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByR2ZvaVRsM21zVXpLdWU4TGdwSmgtMVktemxzSXpEbXFhT1c3aEVNNVB2RUV0OGI3Tm1ma1kyNWlpaWw0UDE0UjdWSTdVbWlZcTdnOTQ0Z3JMdGdNQ3JndWtPV3hnX01pOU1MYTZOVGxkUnFFNEM2cGF6S2xJZw?oc=5",
+      "source": "Ticker News",
+      "feed": "Google News · Global mass shootings",
+      "published_at": "2026-12-15T19:49:04+00:00",
+      "category": "soft_targets",
+      "confidence": "reported",
+      "region": "Global",
+      "area": "Global",
+      "lat": null,
+      "lon": null,
+      "tags": [
+        "mass shooting"
+      ],
+      "source_type": "media",
+      "translated_excerpt_en": "Multiple people were shot at a shopping centre in Charleston.",
+      "translated_excerpt_cs": "Ve více lidech bylo postřeleno v nákupním centru v Charlestonu.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "The incident at the shopping centre highlights ongoing security concerns at public soft targets.",
+      "ai_significance_en": "The incident at the shopping centre highlights ongoing security concerns at public soft targets.",
+      "ai_significance_cs": "Incident v nákupním centru zdůrazňuje pokračující bezpečnostní obavy na veřejných měkkých cílech.",
+      "ai_confidence_note_en": "The information is based solely on the provided news summary and is unverified.",
+      "ai_confidence_note_cs": "Informace vycházejí pouze z poskytnutého shrnutí zprávy a nejsou potvrzené.",
+      "ai_model": "gpt-4.1-mini"
+    },
     {
       "id": "64a232b296fbfbf7",
       "title": "Multiple people shot at a West Ashley shopping center - Post and Courier",
@@ -20,7 +49,17 @@
       "tags": [
         "mass shooting"
       ],
-      "source_type": "media"
+      "source_type": "media",
+      "translated_excerpt_en": "Multiple people were shot at a West Ashley shopping center, according to Post and Courier.",
+      "translated_excerpt_cs": "Podle Post and Courier bylo na nákupním centru ve West Ashley postřeleno několik lidí.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "The incident involves a shooting at a public shopping center, indicating a potential threat to civilians in a soft target location.",
+      "ai_significance_en": "The incident involves a shooting at a public shopping center, indicating a potential threat to civilians in a soft target location.",
+      "ai_significance_cs": "Jedná se o střelbu na veřejném nákupním centru, což představuje možnou hrozbu pro civilisty na měkkém cíli.",
+      "ai_confidence_note_en": "This information is based solely on the public news-feed item from Post and Courier and is unverified.",
+      "ai_confidence_note_cs": "Tyto informace vycházejí pouze z veřejné zprávy od Post and Courier a nebyly ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "2dcc39723c03128c",
@@ -39,7 +78,17 @@
       "tags": [
         "mass shooting"
       ],
-      "source_type": "media"
+      "source_type": "media",
+      "translated_excerpt_en": "A man who was misidentified as a person of interest in the Brown University mass shooting has filed a lawsuit against the school and newspapers.",
+      "translated_excerpt_cs": "Muž, který byl mylně označen jako osoba zájmu ve střelbě na Brownově univerzitě, podal žalobu proti škole a novinám.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This case highlights issues of misidentification and potential reputational harm following a mass shooting incident.",
+      "ai_significance_en": "This case highlights issues of misidentification and potential reputational harm following a mass shooting incident.",
+      "ai_significance_cs": "Tento případ zdůrazňuje problémy spojené s mylnou identifikací a možné poškození pověsti po masové střelbě.",
+      "ai_confidence_note_en": "The information is based solely on the published news-feed excerpt and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace vychází pouze z dodaného textu zpravodajského zdroje a nebyla samostatně ověřena.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "243cf5da341bdd46",
@@ -56,7 +105,17 @@
       "lat": 48.5,
       "lon": 31.2,
       "tags": [],
-      "source_type": "media"
+      "source_type": "media",
+      "translated_excerpt_en": "Putin tells aides he will take all of Ukraine’s Donbas by June.",
+      "translated_excerpt_cs": "Putin říká svým poradcům, že do června převezme celé Donbas na Ukrajině.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "The statement indicates a declared deadline for a significant territorial objective in the conflict in Ukraine.",
+      "ai_significance_en": "The statement indicates a declared deadline for a significant territorial objective in the conflict in Ukraine.",
+      "ai_significance_cs": "Toto prohlášení uvádí stanovený termín pro dosažení významného územního cíle v konfliktu na Ukrajině.",
+      "ai_confidence_note_en": "This information is reported by Bloomberg.com and is not independently verified.",
+      "ai_confidence_note_cs": "Tyto informace jsou uvedeny na Bloomberg.com a nejsou samostatně ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "69dfca91d6980916",
@@ -73,7 +132,17 @@
       "lat": 51.2,
       "lon": 10.4,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "CERT Polska has received a report about 2 vulnerabilities (from CVE-2026-151669 to CVE-2026-151670) found in Mailgoose software.",
+      "translated_excerpt_cs": "CERT Polska obdržela zprávu o 2 zranitelnostech (od CVE-2026-151669 do CVE-2026-151670) nalezených v softwaru Mailgoose.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "The report highlights security concerns in Mailgoose software that may require attention and mitigation.",
+      "ai_significance_en": "The report highlights security concerns in Mailgoose software that may require attention and mitigation.",
+      "ai_significance_cs": "Zpráva upozorňuje na bezpečnostní problémy v softwaru Mailgoose, které mohou vyžadovat pozornost a řešení.",
+      "ai_confidence_note_en": "The information is based solely on the report received by CERT Polska and is unverified independently.",
+      "ai_confidence_note_cs": "Informace vychází pouze ze zprávy obdržené CERT Polska a nebyla samostatně ověřena.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "79b0af34b1b6edfe",
@@ -92,26 +161,17 @@
       "tags": [
         "NATO"
       ],
-      "source_type": "media"
-    },
-    {
-      "id": "f01a63e8df8ad72a",
-      "title": "Russia’s Drone Hunters Miss Ukrainian Drone, Kill Their Own Police Officer Instead - UNITED24 Media",
-      "summary": "Russia’s Drone Hunters Miss Ukrainian Drone, Kill Their Own Police Officer Instead UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNm4wV004LVJyZUs0SjI4eUtGYks2c2gwQlRwc1JUeEdWcG15RndiVVhDaXhIOXdSQnJMZGNzUzIyTnc5X2VRSkoyOTRtZDFJR3V2OGt1S1dybzJtMmVlSFVrSlpFckFwUkt0THVoRnBKam1ZYk4wR0dkaDg2Q1piYVNoNTFjcjY4cVhieVU1VW1XNEE3RjZJVHFpVjF4bUlHbk5vS2ZqSVNycklRMUNaVG5WNkxGVDJkajdETzNlY1p5NDhoQnc?oc=5",
-      "source": "UNITED24 Media",
-      "feed": "Google News · Ukraine drones",
-      "published_at": "2026-12-15T13:49:24+00:00",
-      "category": "hybrid_threats",
-      "confidence": "reported",
-      "region": "Europe",
-      "area": "Russia",
-      "lat": 60.0,
-      "lon": 90.0,
-      "tags": [
-        "UAS"
-      ],
-      "source_type": "media"
+      "source_type": "media",
+      "translated_excerpt_en": "Russia may not attack NATO but is preparing different threats for Europe — Bloomberg RBC-Ukraine.",
+      "translated_excerpt_cs": "Rusko možná nezaútočí na NATO, ale připravuje různé hrozby pro Evropu — Bloomberg RBC-Ukraine.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "The report indicates a shift or diversification in Russia's strategic threat approach towards Europe without direct NATO confrontation.",
+      "ai_significance_en": "The report indicates a shift or diversification in Russia's strategic threat approach towards Europe without direct NATO confrontation.",
+      "ai_significance_cs": "Zpráva naznačuje změnu nebo diversifikaci ruského strategického přístupu k hrozbám vůči Evropě bez přímého střetu s NATO.",
+      "ai_confidence_note_en": "This information is based on a media report and is unverified.",
+      "ai_confidence_note_cs": "Tyto informace vycházejí ze zprávy médií a nejsou ověřené.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "81575871d4695b36",
@@ -128,7 +188,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "Siemens Polarion versions before V2512 are affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service, or execute arbitrary code. Siemens recommends updating to the latest version and has released a new version for V2506.",
+      "translated_excerpt_cs": "Verze Siemens Polarion před V2512 jsou zranitelné vůči několika chybám, které by umožnily útočníkům získat data, způsobit odmítnutí služby nebo spustit libovolný kód. Siemens doporučuje aktualizovat na nejnovější verzi a uvolnil novou verzi pro V2506.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This advisory highlights serious security vulnerabilities in Siemens Polarion affecting multiple versions, stressing the importance of timely software updates to mitigate risks.",
+      "ai_significance_en": "This advisory highlights serious security vulnerabilities in Siemens Polarion affecting multiple versions, stressing the importance of timely software updates to mitigate risks.",
+      "ai_significance_cs": "Toto varování upozorňuje na závažné bezpečnostní zranitelnosti v Siemens Polarion v několika verzích a zdůrazňuje důležitost včasných aktualizací softwaru k omezení rizik.",
+      "ai_confidence_note_en": "The information is based solely on the published advisory and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace vycházejí výhradně z publikovaného varování a nebyly nezávisle ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "a3776969ea757f35",
@@ -145,7 +215,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends updating to the latest version. Affected versions include COMOS versions prior to 10.6.2 with several CVEs noted.",
+      "translated_excerpt_cs": "COMOS je postiženo několika přetečeními zásobníku na haldě v komponentě třetí strany PDFium. Útočník by mohl tyto zranitelnosti zneužít k libovolnému spuštění kódu tím, že obelstí uživatele, aby importoval nebo otevřel upravený PDF soubor. Siemens vydal novou verzi COMOS a doporučuje aktualizovat na nejnovější verzi. Postiženy jsou verze COMOS před 10.6.2 s několika uvedenými CVE.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "These vulnerabilities pose a significant security risk as they allow remote code execution via malicious PDF files and affect widely used Siemens COMOS software.",
+      "ai_significance_en": "These vulnerabilities pose a significant security risk as they allow remote code execution via malicious PDF files and affect widely used Siemens COMOS software.",
+      "ai_significance_cs": "Tyto zranitelnosti představují významné bezpečnostní riziko, protože umožňují vzdálené spuštění kódu pomocí škodlivých PDF souborů a ovlivňují široce používaný software Siemens COMOS.",
+      "ai_confidence_note_en": "The information is based solely on the published CISA Cybersecurity Advisory and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace jsou založeny pouze na zveřejněném bezpečnostním upozornění CISA a nebyly nezávisle ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "aa5e65d6468daaa0",
@@ -162,7 +242,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product used in several Siemens industrial products. Siemens released new versions for several affected products and recommends updating to the latest versions. Affected versions include SIMATIC PCS neo V5.0 and V6.0 with multiple CVEs listed.",
+      "translated_excerpt_cs": "Společnost WIBU Systems zveřejnila informace o více zranitelnostech a souvisejících opravách produktu CodeMeter Runtime, který se používá v několika průmyslových produktech Siemens. Siemens vydal nové verze několika postižených produktů a doporučuje aktualizaci na nejnovější verze. Postiženy jsou verze SIMATIC PCS neo V5.0 a V6.0 s několika uvedenými CVE.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This announcement highlights security vulnerabilities in widely used Siemens industrial software components and the availability of fixes, emphasizing the importance of timely updates.",
+      "ai_significance_en": "This announcement highlights security vulnerabilities in widely used Siemens industrial software components and the availability of fixes, emphasizing the importance of timely updates.",
+      "ai_significance_cs": "Toto oznámení upozorňuje na bezpečnostní zranitelnosti v běžně používaných průmyslových softwarových komponentách Siemens a dostupnost oprav, zdůrazňující důležitost včasných aktualizací.",
+      "ai_confidence_note_en": "The information is based solely on the provided public summary from CISA Cybersecurity Advisories without independent verification.",
+      "ai_confidence_note_cs": "Informace jsou založeny výhradně na poskytnutém veřejném shrnutí z porad CISA Cybersecurity Advisories bez nezávislé verifikace.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "01960d9d113fa0fe",
@@ -179,7 +269,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product, which is configuration software for digital protection, metering, and control devices. Failure to apply provided remediations may risk exposure of sensitive data and unauthorized access or modification of application data. Affected versions include the PowerLogic Engineering Suite.",
+      "translated_excerpt_cs": "Společnost Schneider Electric si je vědoma zranitelnosti ve svém produktu PowerLogic Engineering Suite (PLES), což je konfigurační software pro digitální ochranu, měření a řídicí zařízení. Nepoužití uvedených řešení může ohrozit citlivá data a vést k neoprávněnému přístupu nebo změně dat aplikace. Postiženy jsou verze PowerLogic Engineering Suite.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This advisory highlights a cybersecurity vulnerability affecting Schneider Electric's PowerLogic Engineering Suite that could compromise sensitive data if remediations are not applied.",
+      "ai_significance_en": "This advisory highlights a cybersecurity vulnerability affecting Schneider Electric's PowerLogic Engineering Suite that could compromise sensitive data if remediations are not applied.",
+      "ai_significance_cs": "Toto upozornění zdůrazňuje kybernetickou zranitelnost produktu Schneider Electric PowerLogic Engineering Suite, která může ohrozit citlivá data, pokud nebudou aplikována dostupná řešení.",
+      "ai_confidence_note_en": "The information is based solely on the supplied summary from the CISA Cybersecurity Advisories and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace vycházejí pouze z dodaného shrnutí z porad CISA Cybersecurity Advisories a nebyly samostatně ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "88270f0824c67fde",
@@ -196,7 +296,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432, a use-after-free vulnerability in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations where fixes are not yet available. All versions of the data manager are affected.",
+      "translated_excerpt_cs": "SENTRON 7KT PAC1261 Data Manager je zasažen zranitelností CVE-2026-98432, která je use-after-free chybou v Linuxovém jádře v části pro IPv4 TCP spojení, jež umožňuje neautentizovanému vzdálenému útočníkovi způsobit poškození paměti, odmítnutí služby nebo potenciálně spustit libovolný kód. Siemens připravuje opravy a doporučuje zmírňující opatření, pokud opravy zatím nejsou dostupné. Všechny verze tohoto správce dat jsou zranitelné.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This vulnerability poses a high-risk cybersecurity threat to Siemens SENTRON 7KT PAC1261 Data Manager affecting all versions, with potentially severe impact including remote code execution.",
+      "ai_significance_en": "This vulnerability poses a high-risk cybersecurity threat to Siemens SENTRON 7KT PAC1261 Data Manager affecting all versions, with potentially severe impact including remote code execution.",
+      "ai_significance_cs": "Tato zranitelnost představuje vysoce rizikovou kybernetickou hrozbu pro Siemens SENTRON 7KT PAC1261 Data Manager ve všech verzích s potenciálně závažnými následky včetně vzdáleného spuštění kódu.",
+      "ai_confidence_note_en": "This summary is based solely on the information provided by the CISA Cybersecurity Advisories and has not been independently verified.",
+      "ai_confidence_note_cs": "Tento souhrn je založen výhradně na informacích poskytnutých CISA Cybersecurity Advisories a nebyl nezávisle ověřen.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "4c54a2c7e8508ba1",
@@ -213,7 +323,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation: CVE-2026-123903 affecting Broadcom VMware vCenter Server and CVE-2026-142119 affecting ONLYOFFICE Workspace. These vulnerabilities are common attack vectors and pose significant risks to the federal enterprise. Binding Operational Directive 26-04 mandates prioritizing security updates based on risk.",
+      "translated_excerpt_cs": "CISA přidala dvě nové zranitelnosti do svého katalogu známých zneužívaných zranitelností (KEV) na základě důkazů o aktivním zneužívání: CVE-2026-123903 postihující Broadcom VMware vCenter Server a CVE-2026-142119 postihující ONLYOFFICE Workspace. Tyto zranitelnosti jsou častým vstupním bodem pro kybernetické útoky a představují významná rizika pro federální sféru. Vázaná operační směrnice 26-04 stanovuje požadavky na správu zranitelností s prioritou aktualizací podle rizika.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "The update highlights current, actively exploited vulnerabilities requiring urgent attention to protect federal cybersecurity infrastructure.",
+      "ai_significance_en": "The update highlights current, actively exploited vulnerabilities requiring urgent attention to protect federal cybersecurity infrastructure.",
+      "ai_significance_cs": "Aktualizace zdůrazňuje aktuální, aktivně zneužívané zranitelnosti, vyžadující naléhavou pozornost k ochraně federální kybernetické infrastruktury.",
+      "ai_confidence_note_en": "This information is based on the CISA advisory and has not been independently verified.",
+      "ai_confidence_note_cs": "Tyto informace vycházejí z doporučení CISA a nebyly nezávisle ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "8c92ee27ddf085f6",
@@ -230,7 +350,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations where fixes are not yet available.",
+      "translated_excerpt_cs": "Zařízení SIMATIC S7-1500 obsahují několik zranitelností v integrovaném webovém serveru, které mohou umožnit vzdáleným útočníkům zachovat nepovolený přístup prostřednictvím aktivních relací nebo provádět neúmyslné zápisy proměnných PLC prostřednictvím útoku cross-site request forgery. Úspěšné využití by mohlo ohrozit důvěrnost, integritu a dostupnost postižených zařízení. Siemens vydal nové verze pro několik postižených produktů a doporučuje aktualizovat na nejnovější verze. Siemens připravuje další opravy a doporučuje konkrétní zmírňující opatření tam, kde opravy ještě nejsou k dispozici.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This advisory highlights critical vulnerabilities affecting Siemens PLCs that could impact industrial system security, prompting immediate updates and mitigations.",
+      "ai_significance_en": "This advisory highlights critical vulnerabilities affecting Siemens PLCs that could impact industrial system security, prompting immediate updates and mitigations.",
+      "ai_significance_cs": "Toto varování zdůrazňuje kritické zranitelnosti ovlivňující PLC Siemens, které mohou ohrozit bezpečnost průmyslových systémů a vyžadují okamžité aktualizace a opatření.",
+      "ai_confidence_note_en": "Information is based solely on the advisory and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace jsou založeny pouze na doporučení a nebyly nezávisle ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "0e57901bc8fe5af7",
@@ -247,7 +377,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and multiple Schneider Electric products. Failure to apply the provided mitigations may allow unauthenticated remote code execution, risking disruption of system operations and compromise of affected systems. Schneider Electric has identified affected products and is providing remediation and mitigation guidance to help reduce exposure.",
+      "translated_excerpt_cs": "Společnost Schneider Electric je si vědoma kritické zranitelnosti CVE-2026-127148, která je součástí projektu PLC2Shell a ovlivňuje běhové prostředí CODESYS Control a více produktů Schneider Electric. Nepoužití poskytovaných opatření může umožnit neautentizované vzdálené provedení kódu, což může vést k narušení provozu systémů a kompromitaci postižených systémů. Schneider Electric identifikovala dotčené produkty a poskytuje návod k nápravě a zmírnění rizik, aby pomohla zákazníkům snížit expozici.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This advisory highlights a critical vulnerability impacting multiple industrial control products, emphasizing the importance of applying mitigations to maintain system security.",
+      "ai_significance_en": "This advisory highlights a critical vulnerability impacting multiple industrial control products, emphasizing the importance of applying mitigations to maintain system security.",
+      "ai_significance_cs": "Toto upozornění zdůrazňuje kritickou zranitelnost ovlivňující více produktů průmyslové automatizace a zdůrazňuje důležitost aplikace opatření pro udržení bezpečnosti systémů.",
+      "ai_confidence_note_en": "The information is unverified beyond the provided summary from CISA Cybersecurity Advisories.",
+      "ai_confidence_note_cs": "Informace nejsou ověřeny nezávisle nad rámec poskytnutého shrnutí z CISA Cybersecurity Advisories.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "5fe26e5e9285c84f",
@@ -264,7 +404,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation could allow an unauthenticated attacker to cause denial of service, disclose sensitive information, or potentially execute arbitrary code.",
+      "translated_excerpt_cs": "Schneider Electric je si vědom kritické zranitelnosti, běžně označované jako Node2Shell, Brotli2Shell, HTTP2Shell nebo Broccoli2Shell, která ovlivňuje knihovnu pro dekompresi Google Brotli. Tato zranitelnost zasahuje několik softwarových komponent třetích stran, včetně Node.js a Microsoft .NET, které jsou používány v produktech Schneider Electric. Úspěšné zneužití může neautentizovanému útočníkovi umožnit způsobit odmítnutí služby, prozradit citlivé informace nebo potenciálně spustit libovolný kód.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This vulnerability represents a significant cybersecurity risk due to its potential to disrupt Schneider Electric systems and compromise sensitive data.",
+      "ai_significance_en": "This vulnerability represents a significant cybersecurity risk due to its potential to disrupt Schneider Electric systems and compromise sensitive data.",
+      "ai_significance_cs": "Tato zranitelnost představuje významné kybernetické riziko díky potenciálu narušit systémy Schneider Electric a kompromitovat citlivá data.",
+      "ai_confidence_note_en": "The information is based on a public advisory and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace vychází z veřejného upozornění a nebyla nezávisle ověřena.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "fbbeedaaf4bb02f5",
@@ -281,7 +431,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "Siemens SCALANCE LPE9403 and LPE9423 devices with Firmware version 5.0 or lower have memory corruption vulnerabilities that may allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations where fixes are not yet available. The affected versions include SCALANCE LPE9403 (6GK5998-3GS00-2AC2) and SCALANCE LPE9423 (6GK5998-3GS10-2AC2).",
+      "translated_excerpt_cs": "Zařízení Siemens SCALANCE LPE9403 a LPE9423 s firmware verzí 5.0 nebo nižší mají zranitelnosti způsobující poškození paměti, které mohou umožnit neautentizovanému útočníkovi s přístupem z přilehlé sítě vyvolat stav odmítnutí služby. Siemens doporučuje opatření, pokud opravy dosud nejsou k dispozici. Postiženy jsou verze SCALANCE LPE9403 (6GK5998-3GS00-2AC2) a SCALANCE LPE9423 (6GK5998-3GS10-2AC2).",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "The vulnerabilities highlight risks in Siemens SCALANCE devices that could disrupt network operations and thus require attention and mitigations.",
+      "ai_significance_en": "The vulnerabilities highlight risks in Siemens SCALANCE devices that could disrupt network operations and thus require attention and mitigations.",
+      "ai_significance_cs": "Zranitelnosti upozorňují na rizika v zařízeních Siemens SCALANCE, která mohou narušit síťový provoz a vyžadují pozornost a opatření.",
+      "ai_confidence_note_en": "This information is based solely on the supplied cybersecurity advisory and has not been independently verified.",
+      "ai_confidence_note_cs": "Tyto informace jsou založeny výhradně na dodané kybernetické bezpečnostní zprávě a nebyly nezávisle ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "65a4b832b6a1c938",
@@ -298,7 +458,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "The CSAF summary states that debsbom has an improper checksum verification vulnerability in its download functionality, allowing attackers to introduce modified source files without detection. Siemens released a new version and recommends updating to it. Affected versions include debsbom versions below 0.11.0 (CVE-2026-137897).",
+      "translated_excerpt_cs": "Shrnutí CSAF uvádí, že debsbom má zranitelnost v nesprávné kontrole kontrolního součtu při stahování, která umožňuje útočníkům zavést pozměněné zdrojové soubory bez zjištění. Siemens vydal novou verzi a doporučuje provést aktualizaci. Zranitelné jsou verze debsbom nižší než 0.11.0 (CVE-2026-137897).",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This vulnerability could compromise the integrity of downloaded source packages, making prompt updates important.",
+      "ai_significance_en": "This vulnerability could compromise the integrity of downloaded source packages, making prompt updates important.",
+      "ai_significance_cs": "Tato zranitelnost může ohrozit integritu stahovaných zdrojových balíčků, proto je důležitá rychlá aktualizace.",
+      "ai_confidence_note_en": "The information is based solely on the published CSAF summary and Siemens advisory without independent verification.",
+      "ai_confidence_note_cs": "Informace vycházejí výhradně ze zveřejněného shrnutí CSAF a doporučení Siemens bez nezávislé verifikace.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "98c33e08f7754277",
@@ -315,7 +485,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities triggered by reading SPP format files. Opening a malicious file could crash the application or allow arbitrary code execution. Siemens has released updates and recommends applying the latest versions. Affected version: Tecnomatix Plant Simulation V2504 vers:intdot/<2504.0021.",
+      "translated_excerpt_cs": "Siemens Tecnomatix Plant Simulation obsahuje dvě zranitelnosti při zpracování souborů ve formátu SPP. Otevření škodlivého souboru může způsobit pád aplikace nebo umožnit spuštění libovolného kódu. Siemens vydal aktualizace a doporučuje nainstalovat nejnovější verze. Postižená verze: Tecnomatix Plant Simulation V2504 vers:intdot/<2504.0021.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This advisory highlights critical security vulnerabilities that require prompt software updates to mitigate potential exploitation risks.",
+      "ai_significance_en": "This advisory highlights critical security vulnerabilities that require prompt software updates to mitigate potential exploitation risks.",
+      "ai_significance_cs": "Toto doporučení upozorňuje na kritické bezpečnostní zranitelnosti vyžadující rychlou aktualizaci softwaru k omezení rizika zneužití.",
+      "ai_confidence_note_en": "The information is based solely on the public advisory and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace vychází pouze z veřejného doporučení a nebyla samostatně ověřena.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "9e63f7f03d483c74",
@@ -332,7 +512,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "The Siemens Building X Access app for Android and iOS contains multiple OAuth authorization vulnerabilities that could allow attackers to obtain access tokens and potentially gain unauthorized access to app functionality and data. Siemens has released new versions and recommends updating to the latest versions. Affected versions include Building X Access for Android and iOS prior to 2.3.2 (CVE-2026-101194, CVE-2026-101199).",
+      "translated_excerpt_cs": "Aplikace Siemens Building X Access pro Android a iOS obsahuje několik zranitelností v OAuth autorizaci, které by mohly umožnit útočníkům získat přístupové tokeny a potenciálně nezákonně získat přístup k funkcím a datům aplikace. Siemens vydal nové verze a doporučuje aktualizaci na nejnovější verze. Zranitelné jsou verze Building X Access pro Android a iOS starší než 2.3.2 (CVE-2026-101194, CVE-2026-101199).",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "Identifies security vulnerabilities in a widely used Siemens mobile app with recommended updates to mitigate risks.",
+      "ai_significance_en": "Identifies security vulnerabilities in a widely used Siemens mobile app with recommended updates to mitigate risks.",
+      "ai_significance_cs": "Upozorňuje na bezpečnostní zranitelnosti v široce používané mobilní aplikaci Siemens s doporučením aktualizací ke snížení rizik.",
+      "ai_confidence_note_en": "This summary is based solely on the provided text without independent verification.",
+      "ai_confidence_note_cs": "Tento souhrn vychází pouze z poskytnutého textu bez nezávislého ověření.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "786db45c3f33c385",
@@ -351,7 +541,17 @@
       "tags": [
         "critical infrastructure"
       ],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) all versions (CVE-2026-146700).",
+      "translated_excerpt_cs": "Úspěšné zneužití této zranitelnosti by mohlo umožnit neautentizovanému vzdálenému útočníkovi upravit nastavení zařízení. Následující verze systému Advance Care IP Nurse Call System jsou zasaženy: IP Nurse Call System (webové rozhraní pro správu) všechny verze (CVE-2026-146700).",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This vulnerability affects healthcare-related critical infrastructure systems across multiple countries and could impact device security.",
+      "ai_significance_en": "This vulnerability affects healthcare-related critical infrastructure systems across multiple countries and could impact device security.",
+      "ai_significance_cs": "Tato zranitelnost ovlivňuje kritickou infrastrukturu ve zdravotnictví v několika zemích a může mít dopad na zabezpečení zařízení.",
+      "ai_confidence_note_en": "The information is based on a public cybersecurity advisory and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace vycházejí z veřejného kybernetického varování a nebyly nezávisle ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "6825fd9bf9c77a4c",
@@ -368,7 +568,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions.",
+      "translated_excerpt_cs": "Zařízení SIMATIC S7-1500 obsahují dvě zranitelnosti HTTP request smuggling v integrovaném webovém serveru, které by mohly neautentizovanému vzdálenému útočníkovi umožnit způsobit HTTP request desynchronizaci, pokud jsou zařízení nasazena za mezilehlým HTTP proxy. To by mohlo potenciálně ohrozit důvěrnost a integritu postižených systémů. Nasazení, kde je webový server přístupný přímo bez mezilehlého HTTP proxy, nejsou zasaženy. Siemens vydal nové verze pro několik postižených produktů a doporučuje aktualizovat na nejnovější verze.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "The advisory highlights critical vulnerabilities affecting industrial control devices that could impact system confidentiality and integrity if exploited behind HTTP proxies.",
+      "ai_significance_en": "The advisory highlights critical vulnerabilities affecting industrial control devices that could impact system confidentiality and integrity if exploited behind HTTP proxies.",
+      "ai_significance_cs": "Upozornění zdůrazňuje kritické zranitelnosti ovlivňující průmyslová řídicí zařízení, které mohou při zneužití za HTTP proxy ovlivnit důvěrnost a integritu systému.",
+      "ai_confidence_note_en": "The information is based solely on the public advisory from CISA without independent verification.",
+      "ai_confidence_note_cs": "Informace jsou založeny pouze na veřejném upozornění od CISA bez nezávislé verifikace.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "bbbd8e791a18819a",
@@ -385,7 +595,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, known as \"Java4Shell\" (CVE-2026-114938). This heap-based out-of-bounds write could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. Siemens Private Mendix Platform versions Private Mendix Platform V1.24 vers:intdot/<2.8.2 and Private Mendix Platform V2.8 are affected.",
+      "translated_excerpt_cs": "Dne 17. listopadu 2026 projekt OpenJDK vydal bezpečnostní aktualizace řešící kritickou zranitelnost v hardwarově akcelerovaném dekodéru Base64 v OpenJDK HotSpot JVM, známou jako \"Java4Shell\" (CVE-2026-114938). Tato chyba přetečení haldy může umožnit vzdálenému, neautentizovanému útočníkovi způsobit poškození paměti a potenciálně spustit libovolný kód. Jsou zasaženy verze Siemens Private Mendix Platform: Private Mendix Platform V1.24 vers:intdot/<2.8.2 a Private Mendix Platform V2.8.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This advisory reveals a critical security flaw affecting widely used Java-based platforms including Siemens Private Mendix, highlighting the need for urgent patching.",
+      "ai_significance_en": "This advisory reveals a critical security flaw affecting widely used Java-based platforms including Siemens Private Mendix, highlighting the need for urgent patching.",
+      "ai_significance_cs": "Toto upozornění odhaluje kritickou bezpečnostní chybu, která ovlivňuje široce používané platformy založené na Javě včetně Siemens Private Mendix, a zdůrazňuje potřebu okamžitého záplatování.",
+      "ai_confidence_note_en": "The information is based solely on the publicly available CISA Cybersecurity Advisories and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace jsou založeny pouze na veřejně dostupných bezpečnostních upozorněních CISA a nebyly nezávisle ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "c42b52eaaadd27d1",
@@ -402,7 +622,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+      "translated_excerpt_cs": "Zařízení SIMATIC S7-1500 obsahují dvě zranitelnosti v PUT/GET a BRCV SFB, které mohou umožnit neautentizovanému vzdálenému útočníkovi zpřístupnit nechtěný obsah paměti nebo způsobit stav odmítnutí služby, čímž může dojít k ohrožení důvěrnosti a dostupnosti postižených zařízení. Siemens vydal nové verze firmwaru pro postižené produkty a doporučuje aktualizovat na nejnovější verze. Siemens připravuje další opravy a doporučuje specifická zmírnění pro produkty, kde opravy nejsou nebo zatím nejsou k dispozici.",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This advisory highlights critical vulnerabilities affecting industrial control devices, emphasizing the importance of timely updates to maintain device security.",
+      "ai_significance_en": "This advisory highlights critical vulnerabilities affecting industrial control devices, emphasizing the importance of timely updates to maintain device security.",
+      "ai_significance_cs": "Toto varování upozorňuje na kritické zranitelnosti ovlivňující průmyslová řídicí zařízení a zdůrazňuje důležitost včasných aktualizací pro zachování bezpečnosti zařízení.",
+      "ai_confidence_note_en": "Information is based solely on the supplied summary and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace jsou založeny pouze na dodaném shrnutí a nebyly nezávisle ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "05f7bb79e195b8f4",
@@ -421,7 +651,17 @@
       "tags": [
         "critical infrastructure"
       ],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, potentially enabling arbitrary code execution. Siemens is preparing fixes and recommends mitigations where fixes are not yet available. All versions of Siemens SICAM FCM Configurator are affected (CVE-2026-121879).",
+      "translated_excerpt_cs": "Konfigurátor SICAM FCM obsahuje zranitelnost Directory Path Traversal, která umožňuje útočníkovi přepsat místní soubory, což může vést k provedení libovolného kódu. Siemens chystá opravy a doporučuje opatření tam, kde opravy ještě nejsou k dispozici. Jsou postiženy všechny verze konfigurátoru Siemens SICAM FCM (CVE-2026-121879).",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This vulnerability poses a critical security risk with a high CVSS score affecting critical infrastructure sectors.",
+      "ai_significance_en": "This vulnerability poses a critical security risk with a high CVSS score affecting critical infrastructure sectors.",
+      "ai_significance_cs": "Tato zranitelnost představuje kritické bezpečnostní riziko s vysokým skóre CVSS, které se týká kritických infrastrukturních sektorů.",
+      "ai_confidence_note_en": "The information is sourced from CISA Cybersecurity Advisories and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace jsou získány z porad CISA Cybersecurity Advisories a nebyly samostatně ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "ed1092dd511a2f6c",
@@ -438,7 +678,17 @@
       "lat": 15.0,
       "lon": -75.0,
       "tags": [],
-      "source_type": "official"
+      "source_type": "official",
+      "translated_excerpt_en": "Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285 through CVE-2026-140311).",
+      "translated_excerpt_cs": "Úspěšné využití těchto zranitelností by mohlo útočníkovi umožnit přístup k neoprávněným informacím, získání přihlašovacích údajů a způsobení výpadku služby. Následující verze CISA Malcolm jsou zasaženy: Malcolm <=26.09.0 (CVE-2026-140285 až CVE-2026-140311).",
+      "ai_summary_en": "",
+      "ai_summary_cs": "",
+      "ai_summary": "This advisory highlights critical vulnerabilities in CISA Malcolm that pose risks of unauthorized access, credential compromise, and denial-of-service.",
+      "ai_significance_en": "This advisory highlights critical vulnerabilities in CISA Malcolm that pose risks of unauthorized access, credential compromise, and denial-of-service.",
+      "ai_significance_cs": "Toto doporučení upozorňuje na kritické zranitelnosti v CISA Malcolm, které představují riziko neoprávněného přístupu, kompromitace přihlašovacích údajů a výpadku služby.",
+      "ai_confidence_note_en": "The information is based solely on the supplied advisory and has not been independently verified.",
+      "ai_confidence_note_cs": "Informace vycházejí pouze z dodaného doporučení a nebyly nezávisle ověřeny.",
+      "ai_model": "gpt-4.1-mini"
     },
     {
       "id": "a8971dc375bcd8a2",
@@ -767,25 +1017,6 @@
       "source_type": "media"
     },
     {
-      "id": "13454c619cad5923",
-      "title": "Memphis police looking for 3 suspects in North Memphis mass shooting - The Commercial Appeal",
-      "summary": "Memphis police looking for 3 suspects in North Memphis mass shooting The Commercial Appeal",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSm1YZ2s3ZEJlbDVVYjNFWEh4Nm5RUlkyTmpSZXRybU1ia2U3SWVESngxYkJ2cDdWdHhyZ2hMRjRSYjZNcGtIekp5S1F4dWtUcGRVcTRJOFhPVXYtRWl1cHZFdWY3REpseEdtdFU0cDNCTkEyLVA0a3dJYTVLV003X0dRUVhUaFE3dDlGSVdIeEVNbGFROEdYSE9PeUNrNmxrTlVfSHZaUQ?oc=5",
-      "source": "The Commercial Appeal",
-      "feed": "Google News · Global mass shootings",
-      "published_at": "2026-12-14T20:56:00+00:00",
-      "category": "soft_targets",
-      "confidence": "reported",
-      "region": "Global",
-      "area": "Global",
-      "lat": null,
-      "lon": null,
-      "tags": [
-        "mass shooting"
-      ],
-      "source_type": "media"
-    },
-    {
       "id": "c14f28b129b01adf",
       "title": "Deputies honored for response at homeschool academy after ‘active shooter’ call - WSAV-TV",
       "summary": "Deputies honored for response at homeschool academy after ‘active shooter’ call WSAV-TV",
@@ -830,23 +1061,6 @@
       "feed": "Google News · Ukraine war",
       "published_at": "2026-12-14T19:24:59+00:00",
       "category": "conflict",
-      "confidence": "reported",
-      "region": "Ukraine",
-      "area": "Ukraine",
-      "lat": 48.5,
-      "lon": 31.2,
-      "tags": [],
-      "source_type": "media"
-    },
-    {
-      "id": "530e54484eee0df3",
-      "title": "\"The Russians are near Zaporizhzhia, but there's a catch\": Ukraine's Defence Intelligence posts video of captured soldiers - Українська правда",
-      "summary": "\"The Russians are near Zaporizhzhia, but there's a catch\": Ukraine's Defence Intelligence posts video of captured soldiers Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3VUIzaFI0dHJIZF9zd25tZ2ZYZWFNbU1mNjVEYk5EV0duWWN6YzVHZEY3WVZnM1Q1TzhYSnlVWGo3TFo4bTlLNlg3dll5WUhNRk1jZ1JLTWU0clF6cm5OVUdvVljSAXBBVV95cUxPTDNWZ0tUakRrTlQxZkU5ZkphZ0pwejNWZWM5ay1VYWEzNThEUlZpREthNVhqRTJnZHVDbFliR1lQeFFqN0tiVU5zeVZBRXNQUExVazlEN1l0SFNOS0s2OUZGVURyMFBuRVlEWTNlMmV5?oc=5",
-      "source": "Українська правда",
-      "feed": "Google News · Ukraine war",
-      "published_at": "2026-12-14T19:18:00+00:00",
-      "category": "cyber",
       "confidence": "reported",
       "region": "Ukraine",
       "area": "Ukraine",
@@ -1210,6 +1424,23 @@
       "source_type": "media"
     },
     {
+      "id": "d8d6d22ecc5cd8c1",
+      "title": "Russia advances in Kostiantynivka for the third time this month, though analysts say Ukraine is in its strongest position in years - Euromaidan Press",
+      "summary": "Russia advances in Kostiantynivka for the third time this month, though analysts say Ukraine is in its strongest position in years Euromaidan Press",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSGhaRGpxdTZNZ2FJU2VGNUQxNmR5RjBRbHcxTmxMQ0Y3OUd0bVVEaXdNZDgxQnJsU1dsWUZoRUdOMEJYbWgzckQyT0RXdy1YOTIxYjRtX3JzOThwb1IxOWxTOTJlem9qRkVnQjRHdmEzTDNUZTZPUmVSbENzamRITTBFNEZWejJicVVyY0prSTlyY3lEZG11SlZZOGNBbXl3cENNeWt3eUZCUVR1YmxwR21sX0VuZGhyU3FUZElsN01vWGRKc1JSQ2REV2UxUHBCc1dyTXNGUXFvWFh4TmdRV05sSHdRMUVHNzl2b0Q5RFAzMGxhZ0dZU3RkSzVwQQ?oc=5",
+      "source": "Euromaidan Press",
+      "feed": "Google News · Ukraine war",
+      "published_at": "2026-12-14T08:32:54+00:00",
+      "category": "conflict",
+      "confidence": "reported",
+      "region": "Ukraine",
+      "area": "Ukraine",
+      "lat": 48.5,
+      "lon": 31.2,
+      "tags": [],
+      "source_type": "media"
+    },
+    {
       "id": "713a828f8599038d",
       "title": "Air defences shoot down 93 Russian drones targeting Ukraine since evening - Ukrinform",
       "summary": "Air defences shoot down 93 Russian drones targeting Ukraine since evening Ukrinform",
@@ -1229,19 +1460,19 @@
       "source_type": "media"
     },
     {
-      "id": "ec78173531a1fa09",
-      "title": "Russian killer drones now haunt the streets of Ukraine's second-largest city - The Kyiv Independent",
-      "summary": "Russian killer drones now haunt the streets of Ukraine's second-largest city The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1Nwb2EwQW5wajRZd0FiU21LQ3lIemNIYjZqQnV3NXhmV2FXZUxUaVg1MzJkSEtTSnBSOGs5bllqLTRhdXo3eHpuYkFnQmc2c1B5ZDl6blMwVDcxSVRUMzBXeXBEc0s3UzF6aFBsRVJ0OEp1NkZrX0tJbEdoUnBHZ2ZfUVBvNEp6aFZSV3hJMXZiQncyQXR6dHFFTThTMW5OQnhIUno2SQ?oc=5",
-      "source": "The Kyiv Independent",
+      "id": "74e8109fbe78ebc0",
+      "title": "Ukrainian air defence downs 93 Russian drones overnight, with strikes recorded at 21 locations - Українська правда",
+      "summary": "Ukrainian air defence downs 93 Russian drones overnight, with strikes recorded at 21 locations Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hQjVYN0pfRkJPWFdDTlRwUE1oeWNzLXU2RUpLVVBpczRZZEdVRkpuQzFpbEVEWGdWTWQtVS1vWjBpbFBRMWtERENwQ1YxS2l5bVZUcFg4aGtQdG1pb3BuX3N5NW_SAXBBVV95cUxQdTRFWWtvYWNVVmFwS1UycEl4NDJWSmFIcG92eGtublJmSWFlVXBOWTJyZkM2cEhGNWdqUW0xNGZGclR3WDlBSUlDNmJRc0VUc0ZKbjRnVUZad1JnQWR6WTRaMGJRTG1TVGplUWl5STgx?oc=5",
+      "source": "Українська правда",
       "feed": "Google News · Ukraine drones",
-      "published_at": "2026-12-14T07:00:28+00:00",
-      "category": "conflict",
+      "published_at": "2026-12-14T06:47:00+00:00",
+      "category": "hybrid_threats",
       "confidence": "reported",
-      "region": "Ukraine",
-      "area": "Ukraine",
-      "lat": 48.5,
-      "lon": 31.2,
+      "region": "Europe",
+      "area": "Europe (approx.)",
+      "lat": 51.2,
+      "lon": 10.4,
       "tags": [
         "UAS"
       ],
@@ -1281,23 +1512,6 @@
       "tags": [
         "mass shooting"
       ],
-      "source_type": "media"
-    },
-    {
-      "id": "553a0aa7d64cdd3a",
-      "title": "Will Russia attack Europe? What intelligence agencies say about the risk, and when - Nacionale",
-      "summary": "Will Russia attack Europe? What intelligence agencies say about the risk, and when Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXZtRVdZeXVKZW9hUXJ3MS1vQXRwc2JvdE1RV09QbVk1VnFlamdvLTVKeGZVSzM3dGpjMlBMQnNIQVl0eW9VN1N3eG5TNHcxc2Vmd1QwRDFyT01RNGRHaEo0UVF1V2xIRjI2OV9rZXFSOURmQjNQUlk4RnVZMVN3ZnBHWE1JTUM4U05tUUo4dXNoZzhocDdGcFJxZ2cyOGk2RDVBY24yWW8?oc=5",
-      "source": "Nacionale",
-      "feed": "Google News · Europe security",
-      "published_at": "2026-12-14T00:54:00+00:00",
-      "category": "hybrid_threats",
-      "confidence": "reported",
-      "region": "Europe",
-      "area": "Russia",
-      "lat": 60.0,
-      "lon": 90.0,
-      "tags": [],
       "source_type": "media"
     },
     {
@@ -1466,23 +1680,6 @@
       "source_type": "media"
     },
     {
-      "id": "4ea31fb1118b90c4",
-      "title": "Man wanted for 19-year-old’s death after shooting at College Mall near IU - Fox 59",
-      "summary": "Man wanted for 19-year-old’s death after shooting at College Mall near IU Fox 59",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzV5TXJRZVk4SHpDczRfSk5PdnpVOWV0bGs3c09RZG9uUGd2eUg2RGNTZ0ZLUFNFMUpwaWZPUDRkTk1heE5qUlhwdUY5ZjNTa0l3TUdZXzBnTWVWZkZacm1VdGt5cnZ1Z1hsX2UxdVJZdDlwbEM0dlBIYVhKMWlWdDlBYWkwNkUzTnFydlFmdlUwWjhkZFpZZzRjQlN1b2ZzYjhYWdIBqgFBVV95cUxPYWxtS1M3MlBoSWJqbTFlLWZtbjl1S1lZc3ZNTDJ0TENOMW45UldiakpOQXJPWXBVVHd2SzRQQUpXYVFSRDhjZGhFb3JRaUhQNjQzR2VsaGFtQ3VFWll5ZUFielhHNGxqNHh3VF9NUWtBdTJoTkJPdjE5Nlg4N3didHhnUHg4X2lNUTV3OE1XWG94UDctTTM3ejNOSm9sOThNUDV0aEc0eXhfQQ?oc=5",
-      "source": "Fox 59",
-      "feed": "Google News · Global mass shootings",
-      "published_at": "2026-12-13T22:24:15+00:00",
-      "category": "hybrid_threats",
-      "confidence": "reported",
-      "region": "Global",
-      "area": "Global",
-      "lat": null,
-      "lon": null,
-      "tags": [],
-      "source_type": "media"
-    },
-    {
       "id": "7e2aaa62e26c4e43",
       "title": "LIVE UPDATES: 1 dead following College Mall shooting Sunday, suspect named - Indiana Daily Student",
       "summary": "LIVE UPDATES: 1 dead following College Mall shooting Sunday, suspect named Indiana Daily Student",
@@ -1587,23 +1784,6 @@
       "source_type": "media"
     },
     {
-      "id": "4af06599153265b0",
-      "title": "Serbia begins three days of mourning after deadly blast at explosives factory - The Guardian",
-      "summary": "Serbia begins three days of mourning after deadly blast at explosives factory The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORF8zOFdHNHhtcUh2ZHpneno2eFk3ak9CRklvNmF1VDZ6REdWSTFENnJKTXVELXN6elRxMUx4ejNra25hZFpFbWNKcC1CR3hXM2RVWUdUM3VqVUs4RHNjeE81bTA5dVRnUWhtalNpcHZ0eUlNQVpEUFU2YVJhVGM0aGd5MnBSa0pvWTdIbFQxdHVjTHR2dGxDcENaMW1sMVg0Nk1qVUtZOXVhemM?oc=5",
-      "source": "The Guardian",
-      "feed": "Google News · Europe security",
-      "published_at": "2026-12-13T12:44:00+00:00",
-      "category": "hybrid_threats",
-      "confidence": "reported",
-      "region": "Europe",
-      "area": "Europe (approx.)",
-      "lat": 51.2,
-      "lon": 10.4,
-      "tags": [],
-      "source_type": "media"
-    },
-    {
       "id": "5a38a6a84ac6e94a",
       "title": "Ukraine Halts Russian Advances and Regains Front Line Initiative - cwibc.co.id",
       "summary": "Ukraine Halts Russian Advances and Regains Front Line Initiative cwibc.co.id",
@@ -1617,6 +1797,23 @@
       "area": "Ukraine",
       "lat": 48.5,
       "lon": 31.2,
+      "tags": [],
+      "source_type": "media"
+    },
+    {
+      "id": "1c3c5191a0a67120",
+      "title": "Putin says Sarmat nuclear missile deployed to repel potential attack from Europe - Türkiye Today",
+      "summary": "Putin says Sarmat nuclear missile deployed to repel potential attack from Europe Türkiye Today",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTzc2bjYybGxVc2ktOExfNEtHcHZXelNJMXVBS0pUTFhTY3pidE1oS1hhUjBrSmhqMnl2enlLQ19VWnR5SzV3bzgxLWRkZVY4VVl5c0NwSjNJOUFhcXNXbVhxZEtCcFRfaFBuZDg2TF96enFEMXhxSDJSNjhQMzRfQjJ4RjJsaDUtbzlTVnJ1NHdhVGszUS1ybmZVeXA1dGhSanVDT2NLRjdoajE0VTQwc3pHRlZDcW5wcGljZ2pkc2g?oc=5",
+      "source": "Türkiye Today",
+      "feed": "Google News · Europe security",
+      "published_at": "2026-12-13T10:11:46+00:00",
+      "category": "hybrid_threats",
+      "confidence": "reported",
+      "region": "Europe",
+      "area": "Europe (approx.)",
+      "lat": 51.2,
+      "lon": 10.4,
       "tags": [],
       "source_type": "media"
     },
@@ -1635,6 +1832,25 @@
       "lat": 48.5,
       "lon": 31.2,
       "tags": [],
+      "source_type": "media"
+    },
+    {
+      "id": "45e9fdb06ed5cc5e",
+      "title": "Air defenses down 80 drones as Russia attacks Ukraine overnight - Ukrinform",
+      "summary": "Air defenses down 80 drones as Russia attacks Ukraine overnight Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGZvY3U5ZFQtOW96WGExNWZONkhrazdxbHpnUUVCcUtNeER2NWJGVXM0aHpzVVV1LVF3SzB3dURoWFVUNUZZbGl0NXZvR1VJajdrM21selpVdTcxVVJScTNNN1hQWkdZYlpiMDJaVFZOMFAyMkw2WTg4SGRZbUdYb0xjSmZNckNWMmp3bURVNTVBUmdSWV85UU4yVzZ4N2N0VlVLckYyWVpsV0NxdXNBRV9VWdIBuAFBVV95cUxNX24zZEZhV2oxQlpoTmVYbDcwZHNHRkkxNVdxY0x3VXRTSFFOdUtLM0dzcHBXdVoybmpyOEhmQzIzVGYwY21GSHliX2VnbEpYRnZacDV0a1RFSU9lU0NzMy1kM0FvZVhWeEF2eTRFZnpRaUNmbENKZi10OVJ2TTMzajNaQTRKLXZFVmFjSjVQX2NZTGxucDFHQ1FkcFZrdkM0LVdUMkl1ZDN0bWt6MkZfbDZoMWMyTlNn?oc=5",
+      "source": "Ukrinform",
+      "feed": "Google News · Ukraine drones",
+      "published_at": "2026-12-13T06:23:00+00:00",
+      "category": "conflict",
+      "confidence": "reported",
+      "region": "Ukraine",
+      "area": "Ukraine",
+      "lat": 48.5,
+      "lon": 31.2,
+      "tags": [
+        "UAS"
+      ],
       "source_type": "media"
     },
     {
@@ -1755,6 +1971,25 @@
       "source": "Action News 5",
       "feed": "Google News · Global mass shootings",
       "published_at": "2026-12-12T02:10:00+00:00",
+      "category": "soft_targets",
+      "confidence": "reported",
+      "region": "Global",
+      "area": "Global",
+      "lat": null,
+      "lon": null,
+      "tags": [
+        "mass shooting"
+      ],
+      "source_type": "media"
+    },
+    {
+      "id": "b9da1ce8108804a1",
+      "title": "Here's how common active shooter attacks are at religious institutions - KCRA",
+      "summary": "Here's how common active shooter attacks are at religious institutions KCRA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjVPSGxyY2g1bXFKcEpNbDNTTENEWnZQTmFqZGxYZjZ6N01PR3h2M25mZ2tGYy1aZnRGbjdfbEtNb01Xd3BCeWhaVGR1NUNnN2lUbTVvbUEtYU9EZ2hfNXJ4b2RfNGY1bHFVa3hvRzNxd0JjYmJ2T2JiYVZHT0NoY0Z2ZXFfcTJ5bklxVg?oc=5",
+      "source": "KCRA",
+      "feed": "Google News · Global mass shootings",
+      "published_at": "2026-12-11T23:55:00+00:00",
       "category": "soft_targets",
       "confidence": "reported",
       "region": "Global",
@@ -2079,6 +2314,23 @@
       "area": "Russia",
       "lat": 60.0,
       "lon": 90.0,
+      "tags": [],
+      "source_type": "media"
+    },
+    {
+      "id": "67c820ae56645bcf",
+      "title": "Barcelona under Hansi Flick: Europe’s most exciting attack and a defence still in progress - Yahoo Sports",
+      "summary": "Barcelona under Hansi Flick: Europe’s most exciting attack and a defence still in progress Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelNGeHJfZjZvd3ZrdDdMcWctZ0N1YVRKVXVqb0VZMlh6TmNpUC14TWkyNkZ4ekRJVTR5cWpJMWlmMmJPaDVGeWNjMzVKSV9NUUZGU3hpdWVjcjRjMGJvZjJtOUNneUZ4TllfT3JMdEU3NENMTDhiNjZWM2gtbUFLWU1VbUZtdHNkYjZ1TTg4SVRoSG1J?oc=5",
+      "source": "Yahoo Sports",
+      "feed": "Google News · Europe security",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "category": "hybrid_threats",
+      "confidence": "reported",
+      "region": "Europe",
+      "area": "Europe (approx.)",
+      "lat": 51.2,
+      "lon": 10.4,
       "tags": [],
       "source_type": "media"
     },

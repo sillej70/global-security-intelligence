@@ -32,7 +32,24 @@ CYBER = ['cyber','ransomware','malware','phishing','data breach','data leak','ha
 DRONES = ['drone','uav','uas','unmanned','shahed','geran','fpv','counter-uas','counter drone','anti-drone','loitering munition']
 UKRAINE = ['ukraine','ukrainian','russia-ukraine','russian invasion','donetsk','kherson','zaporizhzhia','crimea','kursk region']
 MASS_SHOOTINGS = ['mass shooting','mass shootings','school shooting','school shootings','active shooter','shooting rampage','multiple people shot','gun attack','fusillade','schiesserei','schießerei','tiroteo','tiroteio']
-PHYSICAL = ['sabotage','explosion','terror','attack','arson','railway','power grid','critical infrastructure','airspace','incursion','intercept','missile','strike','bombing','shooting','border']
+CATEGORIES = {
+ 'travel':['travel','tourism','tourist','airport disruption','travel warning','evacuation abroad'],
+ 'transport':['railway','railroad','train','metro','public transport','airport','aviation','flight disruption','port closure','shipping','traffic'],
+ 'hybrid_threats':['hybrid threat','hybrid warfare','disinformation','influence operation','foreign interference','electronic warfare','jamming','gps spoofing','counter-uas','counter drone','drone','uav','uas','shahed','geran','cyber-enabled','critical infrastructure'],
+ 'conflict':['war','armed conflict','frontline','battle','military operation','invasion','airstrike','missile strike','shelling','artillery','donetsk','kherson','zaporizhzhia','crimea','kursk region','ukraine','russia-ukraine'],
+ 'crime':['crime','criminal','murder','homicide','robbery','burglary','kidnap','fraud','organized crime','gang','smuggling','drug trafficking'],
+ 'cyber':['cyber','ransomware','malware','phishing','data breach','data leak','hacked','hacking','ddos','vulnerability','zero-day','zero day','botnet','apt','infostealer','exploit','credential'],
+ 'soft_targets':['mass shooting','mass shootings','school shooting','school shootings','active shooter','shooting rampage','multiple people shot','attack on school','attack on hospital','crowd','public event','shopping centre','shopping mall'],
+ 'migration':['migration','migrant','refugee','asylum seeker','border crossing','human trafficking'],
+ 'unrest':['riot','protest','demonstration','civil unrest','clashes','violent protest','strike action','curfew'],
+ 'personal_protection':['personal safety','public safety','protective security','security warning','hostage','missing person','kidnapping threat'],
+ 'natural_hazards':['earthquake','flood','wildfire','forest fire','storm','hurricane','cyclone','tsunami','volcanic','landslide','extreme weather'],
+ 'sabotage':['sabotage','arson','explosion','railway sabotage','undersea cable','power grid attack','infrastructure attack'],
+ 'espionage':['espionage','spy','spying','intelligence operation','surveillance operation','espionage case','state-sponsored spying'],
+ 'terrorism':['terrorism','terrorist','terror attack','bombing','jihadist','extremist attack'],
+ 'health':['outbreak','epidemic','pandemic','public health','health emergency','disease outbreak']
+}
+PHYSICAL = ['explosion','attack','arson','railway','power grid','critical infrastructure','airspace','incursion','intercept','missile','strike','bombing','shooting','border']
 CONFIRMED_HINTS = ['announced','confirmed','statement','officially','according to police','according to the ministry','according to the government','advisory','security alert','cert-eu','cisa','cert.pl','ncsc']
 
 def clean_text(value):
@@ -48,12 +65,14 @@ def entry_date(entry):
 
 def categorize(text, default):
     s=text.lower()
-    if any(k in s for k in MASS_SHOOTINGS): return 'mass_shootings'
-    if any(k in s for k in DRONES): return 'drones'
-    if any(k in s for k in UKRAINE): return 'ukraine'
-    if any(k in s for k in CYBER): return 'cyber'
-    if any(k in s for k in PHYSICAL): return 'physical'
-    return default or 'geopolitics'
+    # Prioritize the most specific KACU-style category to avoid generic matches.
+    priority=('terrorism','sabotage','cyber','espionage','soft_targets','natural_hazards','health','unrest','migration','crime','transport','travel','personal_protection','conflict','hybrid_threats')
+    for category in priority:
+        if any(term in s for term in CATEGORIES[category]):
+            return category
+    if any(k in s for k in UKRAINE) or any(k in s for k in ('war','invasion','frontline','military operation')):
+        return 'conflict'
+    return default if default in CATEGORIES else 'hybrid_threats'
 
 def locate(text, default_region):
     s=text.lower()
@@ -112,14 +131,15 @@ def ai_enrich(events):
     # Limit API use to the newest 25 items. The model must distinguish sourced fact from inference.
     enriched=0
     for event in events:
-        if event.get('ai_summary_en') or enriched >= 25:
+        if event.get('translated_excerpt_en') or enriched >= 25:
             continue
         enriched += 1
         payload={k:event.get(k) for k in ('title','summary','source','category','region','published_at')}
         prompt=("You are an OSINT editor. Analyze this public news-feed item using ONLY the supplied text. "
           "Do not add facts, speculate about attribution, infer casualty counts, or provide tactical/operational details. "
-          "If information is unverified, say so. Return JSON with keys summary_en, summary_cs, significance_en, significance_cs, confidence_note_en, confidence_note_cs. "
-          "Each value must be one concise sentence. Do not claim independent verification.\n\nITEM:\n"+json.dumps(payload,ensure_ascii=False))
+          "If information is unverified, say so. Return JSON with keys excerpt_en, excerpt_cs, significance_en, significance_cs, confidence_note_en, confidence_note_cs. "
+          "excerpt_en and excerpt_cs must be faithful translations of the supplied publisher excerpt, concise but preserving its meaning; if the excerpt is empty, return empty strings. "
+          "Each significance and confidence note must be one concise sentence. Do not claim independent verification.\n\nITEM:\n"+json.dumps(payload,ensure_ascii=False))
         try:
             resp=requests.post('https://api.openai.com/v1/responses',headers={'Authorization':f'Bearer {api_key}','Content-Type':'application/json'},json={'model':model,'input':prompt,'store':False},timeout=50)
             resp.raise_for_status(); data=resp.json()
@@ -129,8 +149,10 @@ def ai_enrich(events):
                     for c in block.get('content',[]):
                         if c.get('type')=='output_text': output+=c.get('text','')
             parsed=json.loads(output.strip().removeprefix('```json').removesuffix('```').strip())
-            event['ai_summary_en']=parsed.get('summary_en','')
-            event['ai_summary_cs']=parsed.get('summary_cs','')
+            event['translated_excerpt_en']=parsed.get('excerpt_en','')
+            event['translated_excerpt_cs']=parsed.get('excerpt_cs','')
+            event['ai_summary_en']=event.get('ai_summary_en','')
+            event['ai_summary_cs']=event.get('ai_summary_cs','')
             event['ai_summary']=parsed.get('significance_en','')
             event['ai_significance_en']=parsed.get('significance_en','')
             event['ai_significance_cs']=parsed.get('significance_cs','')
@@ -154,7 +176,7 @@ def main():
         try:
             previous=json.loads(OUT.read_text(encoding='utf-8')).get('events',[])
             old_by_id={item.get('id'):item for item in previous}
-            ai_fields=('ai_summary_en','ai_summary_cs','ai_summary','ai_significance_en','ai_significance_cs','ai_confidence_note_en','ai_confidence_note_cs','ai_model')
+            ai_fields=('translated_excerpt_en','translated_excerpt_cs','ai_summary_en','ai_summary_cs','ai_summary','ai_significance_en','ai_significance_cs','ai_confidence_note_en','ai_confidence_note_cs','ai_model')
             for event in events:
                 old=old_by_id.get(event['id'],{})
                 for field in ai_fields:
